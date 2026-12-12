@@ -51,10 +51,37 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ---
 
-### 📫 Let’s Connect  
-- [**LinkedIn**](https://www.linkedin.com/in/hariz-razin-m-893638302)
-- [**Email**](mailto:harizrazinm@gmail.com)
-- [**Portfolio**](https://hariz-razin-portfolio.vercel.app/)
+### 📫 Let's Connect
+
+```php
+<?php
+
+class Razin
+{
+    public function contact(): array
+    {
+        return [
+            'linkedin'  => 'linkedin.com/in/hariz-razin-m-893638302',
+            'email'     => 'harizrazinm@gmail.com',
+            'portfolio' => 'hariz-razin-portfolio.vercel.app',
+            'response'  => 'faster than I debug ☕',
+        ];
+    }
+}
+```
+<p align="left">
+  <a href="https://www.linkedin.com/in/hariz-razin-m-893638302">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="64" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:harizrazinm@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="64" alt="Email" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://hariz-razin-portfolio.vercel.app/">
+    <img src="https://skillicons.dev/icons?i=vercel" width="64" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
@@ -69,6 +96,12 @@ I dream of building user-centered solutions while trying to make sense of my cod
   ![Zeyynn's Stats](https://github-readme-stats.vercel.app/api?username=Zeyynn&theme=outrun&show_icons=true&hide_border=true&count_private=true) 
   ![Zeyynn's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyynn&theme=outrun&show_icons=true&hide_border=true&layout=compact)
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zeyynn/Zeyynn/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zeyynn/Zeyynn/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Zeyynn/Zeyynn/output/pacman-contribution-graph.svg">
+</picture>
 
 
 
@@ -140,5 +173,5 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ---
 
-<h1 align="center">Feel free to connect and collaborate! 🚀</h1>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Let's%20build%20something&fontSize=24&animation=fadeIn)
 
