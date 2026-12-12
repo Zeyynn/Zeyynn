@@ -1,6 +1,6 @@
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&size=30&duration=4000&pause=1000&color=004EFF&background=4800A800&center=true&vCenter=true&width=435&lines=Hola+%F0%9F%91%8B%2C+I'm+Razin!++)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&size=30&duration=4000&pause=1000&color=79B8FF&background=4800A800&center=true&vCenter=true&width=435&lines=Hola+%F0%9F%91%8B%2C+I%27m+Razin!)](https://git.io/typing-svg)
 </div>
 
 ---
@@ -36,18 +36,16 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ---
 
-### 🛠️ Skills  
-- **Development:** PHP, HTML, JavaScript, TypeScript, React, Laravel
-- **Soft Skills:** Strong Communication, English Proficiency, Problem-Solving  
-- **Design Expertise:** Web Design, Design Thinking, Web Development  
+### 🛠️ Skills
+- **Soft Skills:** Strong Communication, English Proficiency, Problem-Solving
+- **Design:** Web Design, Design Thinking
+- **Currently learning:** Systems, Applications, and Products (SAP)
 
----
-
-### 🌟 What Drives Me  
-- 💡 Solving challenging problems with creativity and code.  
-- 🖌️ Crafting user-friendly web interfaces and intuitive designs.  
-- 🌐 Pushing boundaries in technology and innovation.
-- 💣 Seeking to learn the environment of SAP Development  
+### 🌟 What Drives Me
+- 💡 Solving challenging problems with creativity and code
+- 🖌️ Crafting user-friendly web interfaces and intuitive designs
+- 🌐 Pushing boundaries in technology and innovation
+- 🚀 Always learning and improving
 
 ---
 
@@ -91,10 +89,9 @@ class Razin
 ---
 
 ### 📊 GitHub Stats 
-<div allign="center">
-  
-  ![Zeyynn's Stats](https://github-readme-stats.vercel.app/api?username=Zeyynn&theme=outrun&show_icons=true&hide_border=true&count_private=true) 
-  ![Zeyynn's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyynn&theme=outrun&show_icons=true&hide_border=true&layout=compact)
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zeyynn&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=1f6feb&show_icons=true&hide_border=true&count_private=true&line_height=22&card_width=450" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyynn&theme=transparent&title_color=58a6ff&text_color=c9d1d9&hide_border=true&layout=compact&card_width=450" />
 </div>
 
 <picture>
@@ -106,6 +103,7 @@ class Razin
 
 
 <h3 align="left">🛠️ Languages and Tools:</h3>
+
 <table>
   <tr>
     <th>Programming Languages</th>
@@ -116,39 +114,12 @@ class Razin
     <th>Others</th>
   </tr>
   <tr>
-    <td allign="center">
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/programming%20languages/c.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/programming%20languages/java.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/programming%20languages/javascript.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/programming%20languages/typescript.svg" height="50" width="50" />
-<img src="https://github.com/bablubambal/All_logo_and_pictures/blob/main/programming%20languages/php.png?raw=true" height="50" width="50" />
-    </td>
-    <td allign="center">
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/others/css.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/frameworks/boostrap.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/others/html.svg" height="50" width="50" />
-    </td>
-    <td allign="center">
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/databases/mysql.svg" height="50" width="50" />
-    </td>
-    <td allign="center">
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/frameworks/laravel.svg" alt="laravel" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/frameworks/react.svg" height="50" width="50" />
-    </td>
-    <td allign="center">
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="50" height="50"/>
-<img src="https://skillicons.dev/icons?i=ae"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="50" height="50"/>
-    </td>
-    <td allign="center">
-<img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/62487087dc4f4f5efee637addbc67a16dd374bf6/text%20editors/vscode.svg" alt="vscode" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/ides/android-studio.svg" alt="android_studio" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/others/npm.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/cloud/github.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/cloud/gitlab.svg" height="50" width="50" />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/7c0ac2ceb9f9d24992ec393d11fa7337d2f92466/others/git.svg" alt="git" height="50" width="50" />
-    </td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c,java,js,ts,php&perline=3" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css,bootstrap,html&perline=3" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=laravel,react&perline=2" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=figma,ae,ps&perline=3" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=unity,vscode,androidstudio,npm,github,gitlab,git&perline=4" /></td>
   </tr>
 </table>
 
@@ -173,5 +144,9 @@ class Razin
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Let's%20build%20something&fontSize=24&animation=fadeIn)
-
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&duration=3500&pause=1200&color=79B8FF&center=true&vCenter=true&width=600&height=50&lines=Let%27s+build+something+together;Feel+free+to+connect+and+collaborate!+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:79B8FF&height=120&section=footer" alt="Footer" />
+</div>
