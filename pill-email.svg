@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="52" viewBox="0 0 140 52" role="img" aria-label="Email">
+  <rect width="140" height="52" rx="26" fill="#fbd5e6"/>
+  <circle cx="34" cy="26" r="6" fill="#f0568f"/>
+  <text x="50" y="32" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#d6336c">Email</text>
+</svg>
