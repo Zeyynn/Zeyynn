@@ -36,33 +36,51 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ---
 
-### 🛠️ Skills
-- **Soft Skills:** Strong Communication, English Proficiency, Problem-Solving
-- **Design:** Web Design, Design Thinking
-- **Currently learning:** Systems, Applications, and Products (SAP)
-
-### 🌟 What Drives Me
-- 💡 Solving challenging problems with creativity and code
-- 🖌️ Crafting user-friendly web interfaces and intuitive designs
-- 🌐 Pushing boundaries in technology and innovation
-- 🚀 Always learning and improving
+<table>
+  <tr>
+    <th align="left">🛠️ Skills</th>
+    <th align="left">🌟 What Drives Me</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><b>Soft Skills:</b> Strong Communication, English Proficiency, Problem-Solving</li>
+        <li><b>Design:</b> Web Design, Design Thinking</li>
+        <li><b>Currently learning:</b> Systems, Applications, and Products (SAP)</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>💡 Solving challenging problems with creativity and code</li>
+        <li>🖌️ Crafting user-friendly web interfaces and intuitive designs</li>
+        <li>🌐 Pushing boundaries in technology and innovation</li>
+        <li>🚀 Always learning and improving</li>
+        <li>☕ Fuelled by caffeine, and the occasional debugging crisis</li>
+        <li>🫲 Fun fact: left-handed</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📫 Let's Connect
 
-<p align="left">
-  <img src="connect-card.svg" height="130" alt="Razin" align="middle" />
-  &nbsp;
-  <a href="https://www.linkedin.com/in/hariz-razin-m-893638302"><img src="pill-linkedin.svg" height="52" alt="LinkedIn" align="middle" /></a>
-  <a href="mailto:harizrazinm@gmail.com"><img src="pill-email.svg" height="52" alt="Email" align="middle" /></a>
-  <a href="https://hariz-razin-portfolio.vercel.app/"><img src="pill-portfolio.svg" height="52" alt="Portfolio" align="middle" /></a>
-</p>
-
----
-
-### ⚡ Fun Facts  
-- 🫲 Left Handed.
+<table>
+  <tr>
+    <td valign="middle" align="center">
+      <img src="connect-card.svg" width="360" alt="Razin" />
+    </td>
+    <td valign="middle" align="center">
+      <a href="https://www.linkedin.com/in/hariz-razin-m-893638302"><img src="pill-linkedin.svg" width="150" alt="LinkedIn" /></a><br>
+      <a href="mailto:harizrazinm@gmail.com"><img src="pill-email.svg" width="150" alt="Email" /></a><br>
+      <a href="https://hariz-razin-portfolio.vercel.app/"><img src="pill-portfolio.svg" width="150" alt="Portfolio" /></a>
+    </td>
+    <td valign="middle" align="center">
+      <img src="https://media.tenor.com/TZHTh24VWKIAAAAj/sleep-token.gif" width="200" alt="Sleep Token" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -101,24 +119,6 @@ I dream of building user-centered solutions while trying to make sense of my cod
   </tr>
 </table>
 
----
-<h3 align="left">🎧 Currently Jamming to:</h3>
-<div align="center">
-  
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=e0rvd2gjqfjg408l4jreo1dx1&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=169cdf&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
-</div>
-
-
----
-<h3 align="left">Repository Card Highlights</h3>
-<div align="center">
-  
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=Zeyynn&repo=Cafe-Management-System-FYP-&theme=outrun)](https://github.com/Zeyynn/Cafe-Management-System-FYP-)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=Zeyynn&repo=SEP-Kafa-Management-System&theme=outrun)](https://github.com/Zeyynn/SEP-Kafa-Management-System)
-
-
-</div>
 
 ---
 
