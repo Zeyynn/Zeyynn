@@ -51,34 +51,12 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ### 📫 Let's Connect
 
-```php
-<?php
-
-class Razin
-{
-    public function contact(): array
-    {
-        return [
-            'linkedin'  => 'linkedin.com/in/hariz-razin-m-893638302',
-            'email'     => 'harizrazinm@gmail.com',
-            'portfolio' => 'hariz-razin-portfolio.vercel.app',
-            'response'  => 'faster than I debug ☕',
-        ];
-    }
-}
-```
 <p align="left">
-  <a href="https://www.linkedin.com/in/hariz-razin-m-893638302">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="64" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:harizrazinm@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="64" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://hariz-razin-portfolio.vercel.app/">
-    <img src="https://skillicons.dev/icons?i=vercel" width="64" alt="Portfolio" />
-  </a>
+  <img src="connect-card.svg" height="130" alt="Razin" align="middle" />
+  &nbsp;
+  <a href="https://www.linkedin.com/in/hariz-razin-m-893638302"><img src="pill-linkedin.svg" height="52" alt="LinkedIn" align="middle" /></a>
+  <a href="mailto:harizrazinm@gmail.com"><img src="pill-email.svg" height="52" alt="Email" align="middle" /></a>
+  <a href="https://hariz-razin-portfolio.vercel.app/"><img src="pill-portfolio.svg" height="52" alt="Portfolio" align="middle" /></a>
 </p>
 
 ---

@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="52" viewBox="0 0 140 52" role="img" aria-label="Portfolio">
-  <rect width="140" height="52" rx="26" fill="#e5dbff"/>
-  <circle cx="30" cy="26" r="6" fill="#9775fa"/>
-  <text x="46" y="32" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#7048e8">Portfolio</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="52" viewBox="0 0 156 52" role="img" aria-label="Portfolio">
+  <rect width="156" height="52" rx="26" fill="#e9ecef"/>
+  <g transform="translate(23 15)" fill="#111111">
+    <path d="M24 22.525H0l12-21.05 12 21.05z" transform="scale(0.92)"/>
+  </g>
+  <text x="56" y="32" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111111">Portfolio</text>
 </svg>
