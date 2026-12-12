@@ -117,6 +117,10 @@ I dream of building user-centered solutions while trying to make sense of my cod
   </tr>
 </table>
 
+<br>
+<br>
+<br>
+
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&duration=3500&pause=1200&color=79B8FF&center=true&vCenter=true&width=600&height=50&lines=Let%27s+build+something+together;Feel+free+to+connect+and+collaborate!+%F0%9F%9A%80" alt="Typing SVG" />
