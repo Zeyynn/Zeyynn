@@ -19,7 +19,7 @@
   <tr>
     <td>
        I'm an fresh graduate casually drowning in the vast ocean of software engineering.
-I dream of building user-centered solutions while trying to make sense of my code <strong>(no it dosen't)</strong>, one at a time. Caffeine is my therapy, and debugging is my daily existential crisis T_T<br><br>I'm currently working as a Junior PHP Developer under a company named Webby Group<br><br>Before working at Webby, I was working at Trigon Tech Sdn Bhd as a Full Stack Developer (Internship)
+I dream of building user-centered solutions while trying to make sense of my code <strong>(no it doesn't)</strong>, one at a time. Caffeine is my therapy, and debugging is my daily existential crisis T_T<br><br>I'm currently working as a Junior PHP Developer under a company named Webby Group<br><br>Before working at Webby, I was working at Trigon Tech Sdn Bhd as a Full Stack Developer (Internship)
       <br><br>
     </td>
     <td>
@@ -27,7 +27,7 @@ I dream of building user-centered solutions while trying to make sense of my cod
       <span>🎓</span>
       </div> 
       <strong>A Fresh Graduate</strong> at <strong>Universiti Malaysia Pahang Sultan Abdullah</strong>,<br>
-      <div>📚<span/>
+      <div>📚</span>
       </div>
        <strong>Faculty of Computing</strong>, specializing in <strong>Software Engineering</strong>.
     </td>
@@ -96,7 +96,7 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
+<h3 align="left">🛠️ Languages and Tools</h3>
 
 <table>
   <tr>
