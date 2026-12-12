@@ -34,8 +34,6 @@ I dream of building user-centered solutions while trying to make sense of my cod
   </tr>
 </table>
 
----
-
 <table>
   <tr>
     <th align="left">🛠️ Skills</th>
@@ -62,8 +60,6 @@ I dream of building user-centered solutions while trying to make sense of my cod
   </tr>
 </table>
 
----
-
 ### 📫 Let's Connect
 
 <table>
@@ -84,11 +80,13 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 ---
 
-### 📊 GitHub Stats 
+### 📊 GitHub Stats
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zeyynn&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=1f6feb&show_icons=true&hide_border=true&count_private=true&line_height=22&card_width=450" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyynn&theme=transparent&title_color=58a6ff&text_color=c9d1d9&hide_border=true&layout=compact&card_width=450" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Zeyynn&show_icons=true&count_private=true&line_height=22&card_width=450&theme=transparent&bg_color=161b22&border_color=30363d&border_radius=16&title_color=58a6ff&text_color=c9d1d9&icon_color=1f6feb" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyynn&layout=compact&card_width=450&theme=transparent&bg_color=161b22&border_color=30363d&border_radius=16&title_color=58a6ff&text_color=c9d1d9" />
 </div>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zeyynn/Zeyynn/output/pacman-contribution-graph-dark.svg">
@@ -118,9 +116,6 @@ I dream of building user-centered solutions while trying to make sense of my cod
     <td align="center"><img src="https://skillicons.dev/icons?i=unity,vscode,androidstudio,npm,github,gitlab,git&perline=4" /></td>
   </tr>
 </table>
-
-
----
 
 <div align="center">
   <a href="https://git.io/typing-svg">
