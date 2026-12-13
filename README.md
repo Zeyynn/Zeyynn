@@ -1,6 +1,6 @@
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&size=30&duration=4000&pause=1000&color=79B8FF&background=4800A800&center=true&vCenter=true&width=435&lines=Hola+%F0%9F%91%8B%2C+I%27m+Razin!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&size=30&duration=4000&pause=1000&color=79B8FF&background=4800A800&center=true&vCenter=true&width=435&lines=Hola%2C+I%27m+Razin!)](https://git.io/typing-svg)
 </div>
 
 ---
@@ -123,7 +123,7 @@ I dream of building user-centered solutions while trying to make sense of my cod
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&duration=3500&pause=1200&color=79B8FF&center=true&vCenter=true&width=600&height=50&lines=Let%27s+build+something+together;Feel+free+to+connect+and+collaborate!+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&duration=3500&pause=1200&color=79B8FF&center=true&vCenter=true&width=600&height=50&lines=Let%27s+build+something+together;Feel+free+to+connect+and+collaborate!" alt="Typing SVG" />
   </a>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:79B8FF&height=120&section=footer" alt="Footer" />
 </div>
