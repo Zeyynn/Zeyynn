@@ -73,7 +73,7 @@ I dream of building user-centered solutions while trying to make sense of my cod
       <a href="https://hariz-razin-portfolio.vercel.app/"><img src="pill-portfolio.svg" width="150" alt="Portfolio" /></a>
     </td>
     <td valign="middle" align="center">
-      <img src="https://media.tenor.com/TZHTh24VWKIAAAAj/sleep-token.gif" width="200" alt="Sleep Token" />
+      <img src="jett.gif" width="200" alt="Sleep Token" />
     </td>
   </tr>
 </table>
